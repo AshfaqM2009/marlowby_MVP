@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Owner: ____________ -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Start my box | Marlowby</title>
+  <meta name="description" content="Sign up for Marlowby, choose a plan, and reserve your first monthly box.">
+  <meta name="theme-color" content="#d6e4f8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231B2FBF'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='20' fill='%23FFF6E6'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Marlowby</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul class="nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="plans.html">Plans</a></li>
+          <li><a href="cities.html">Cities</a></li>
+          <li><a href="makers.html">Our makers</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-red" href="signup.html" aria-current="page">Start my box</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="kicker">Sign up</p>
+        <h1>Where should we send it?</h1>
+        <p class="lead">Fill out your shipping label and pick a plan. Your first box ships when we launch.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="form-heading">
+      <div class="wrap">
+        <h2 id="form-heading" class="sr-only">Sign-up form</h2>
+
+        <form class="form-card" name="signup" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="signup">
+          <p class="sr-only"><label>Leave this empty: <input name="bot-field"></label></p>
+
+          <fieldset class="plans">
+            <legend>Choose your plan</legend>
+            <label class="plan-opt">
+              <input type="radio" name="plan" value="Postcard">
+              <span><strong>Postcard, $39</strong><br>3 to 4 items with a maker story card</span>
+            </label>
+            <label class="plan-opt">
+              <input type="radio" name="plan" value="Parcel" checked>
+              <span><strong>Parcel, $59</strong><br>5 to 6 items plus a city guide and playlist</span>
+            </label>
+            <label class="plan-opt">
+              <input type="radio" name="plan" value="Crate">
+              <span><strong>Crate, $89</strong><br>7 to 8 items plus an experience voucher</span>
+            </label>
+          </fieldset>
+
+          <label class="field">
+            <span>Full name</span>
+            <input type="text" name="name" required autocomplete="name">
+          </label>
+
+          <label class="field">
+            <span>Email</span>
+            <input type="email" name="email" required autocomplete="email">
+          </label>
+
+          <label class="field">
+            <span>ZIP code</span>
+            <input type="text" name="zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" required autocomplete="postal-code">
+          </label>
+
+          <label class="field">
+            <span>Allergies or dietary notes (optional)</span>
+            <textarea name="dietary"></textarea>
+          </label>
+
+          <label class="check">
+            <input type="checkbox" name="gift" value="yes">
+            This box is a gift (leave prices off the slip)
+          </label>
+
+          <button class="btn btn-red" type="submit">Reserve my box</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; Marlowby</span>
+      <ul>
+        <li><a href="plans.html">Plans</a></li>
+        <li><a href="cities.html">Cities</a></li>
+        <li><a href="makers.html">Our makers</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="signup.html">Sign up</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
